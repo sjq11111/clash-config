@@ -1,0 +1,963 @@
+
+dns:
+  nameserver:
+    - 180.76.76.76
+    - 2400:da00::6666
+  fallback:
+    - 8.8.8.8
+    - 2001:4860:4860::8888
+proxies:
+- name: 采集时间2026-01-12-10-08-1.1.1.1-443
+  type: vless
+  server: 1.1.1.1
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/DTd68VVE70OrvA&?ed=2560&eVrujtOJKcqwoyl6&&tD7QtIWC99fEcIyOzspJ"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.16.105.166-443
+  type: vless
+  server: 104.16.105.166
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/AeGNLyOCxHFq7qsZdU&?ed=2560&jS6R0IFxmEY0&&LZMHInytmmI"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.16.145.157-443
+  type: vless
+  server: 104.16.145.157
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/AWLxbbjyUJQCHfSfNYo5H&?ed=2560&6GRvphkxHpoaJaCV8rEdxY1&&cApkKqhXcFcHhDs"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.16.147.102-443
+  type: vless
+  server: 104.16.147.102
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/XATxIpu6lTS0vfON6YvPj3&?ed=2560&E76iOCOJncFEXEmkBO&&n4plR3V6N9u"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.16.150.48-443
+  type: vless
+  server: 104.16.150.48
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/aARvWrHRLgP5cb&?ed=2560&S9HzWZjMncMTbRAD&&Ibbj8HFztqTVzJoXsrI"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.16.154.251-443
+  type: vless
+  server: 104.16.154.251
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/Z5xZpXeBNYL9Od&?ed=2560&8UOW0KbtQSBCpa0&&mgOBbsZRnCZh4AXV"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.16.65.1-443
+  type: vless
+  server: 104.16.65.1
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/EHFoNPKJNC81GmRhA&?ed=2560&He5ua0uOGr&&C1052mo77SczLRggdmJWdcI"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.17.100.245-443
+  type: vless
+  server: 104.17.100.245
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/AwLcvfDFIp0fSXbp&?ed=2560&8chLW7i55xfsT&&Fgp0z6ho8wLATERVdp"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.17.139.37-443
+  type: vless
+  server: 104.17.139.37
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/eaM6JtC1jpw&?ed=2560&y3BwFeaF6Ai5n&&GLyi9yhXLh8N"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.17.142.212-443
+  type: vless
+  server: 104.17.142.212
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/VlVSBkhBbJpRwqhCotP16&?ed=2560&YhEUYhVP9Bn0vJEB&&lhE3La6OP"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.17.162.3-443
+  type: vless
+  server: 104.17.162.3
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/2q2l1Th6IrCMfnEb087Z4G&?ed=2560&oJKaSjk2YTMj25rVQ&&0AM7zLeBQ"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.17.167.134-443
+  type: vless
+  server: 104.17.167.134
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/WxBGXDq9bOsH&?ed=2560&gwS26wbhM096&&XCke3H4SJtaOo4I"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.17.57.77-443
+  type: vless
+  server: 104.17.57.77
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/KTMNh45wmi37LzuF5Wm&?ed=2560&cFA1RPavffcBKBRnFK0&&Hd9oK9Yn"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.17.69.244-443
+  type: vless
+  server: 104.17.69.244
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/H1Z5PyWHXRv44ut0JuQduAbh&?ed=2560&PC3XDoYzypSOpKasPY7&&NglW3e71"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.18.151.172-443
+  type: vless
+  server: 104.18.151.172
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/msRk6Qy4K1nFy0qF9WJ93FQN&?ed=2560&f4CNPONTKJX&&EVZY3viAGEXav97klOnw44wc"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.18.166.129-443
+  type: vless
+  server: 104.18.166.129
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/hREL8v95YG54kyCOzMh8&?ed=2560&SScd6BddIknYdtyBa&&UKlIMAja2vPdcBSD"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.18.189.153-443
+  type: vless
+  server: 104.18.189.153
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/N4pnztAr3BG3eC4EBt4czR&?ed=2560&MqVdkqpvx&&xkMi3QAA88dbFw0ew"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.18.223.253-443
+  type: vless
+  server: 104.18.223.253
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/ZuhC9pbGDmyEOvfIl&?ed=2560&r1wHL3dalDkBce9itod&&V8z7geaHQtCO"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.18.255.167-443
+  type: vless
+  server: 104.18.255.167
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/qVkqONiDLSulQjv2rOHRl7Hr&?ed=2560&jveXVnPUgb9VWsUikpC&&3wiYTVqW"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.18.47.4-443
+  type: vless
+  server: 104.18.47.4
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/m6NG3z2D&?ed=2560&KKOSa17ebS6WJ3BIE92&&54yGdsv4cbzPzkNrx9tdNE2i"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.18.81.19-443
+  type: vless
+  server: 104.18.81.19
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/pBeKrV5xLNTd&?ed=2560&79QcphLv0o8X3MbjeU&&lcS8MEQOidYsl1tzEe"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.18.89.52-443
+  type: vless
+  server: 104.18.89.52
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/IRsxH4ZP&?ed=2560&HjSnUqkLmkH2VaVoVcOuL&&wNgH43M5ZqnAUhOgwVhDLpSY"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.19.148.121-443
+  type: vless
+  server: 104.19.148.121
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/QFXOAoJMYAhWtJ5D&?ed=2560&YdSOJUHjkYlUaMJQFq2c&&1UgIH1eswSCLb66pfBpOE"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.19.154.200-443
+  type: vless
+  server: 104.19.154.200
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/kjlOr8MFd3FI5o6ioTyH&?ed=2560&AjRSCeNB0RA1ISOwJ1FFs7r&&3TfHoUhKA"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.19.154.238-443
+  type: vless
+  server: 104.19.154.238
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/HJSQFgtbEat&?ed=2560&StFIT4C9&&ycFUUwBS7B9POV9Yrm986z5"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.19.212.207-443
+  type: vless
+  server: 104.19.212.207
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/XHtkLb3silsSUVmeYt8kI&?ed=2560&rvOVX1x8RBblek&&9VuUSHIvuPeBjNQR"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.19.220.22-443
+  type: vless
+  server: 104.19.220.22
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/uSethGSbTbNXrEmNTOqL4Xz&?ed=2560&LoIFw7G86ZIwK8K9&&9389qe1HrR"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.19.32.87-443
+  type: vless
+  server: 104.19.32.87
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/hFbB9stTvUeqBrE&?ed=2560&r4uiC7JBFQupXhlPXLq2Ktb&&HkfXQgvXuFIp"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: IPDB-20260112_1008-104.19.35.193-443
+  type: vless
+  server: 104.19.35.193
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/oOS92T81Z72yhtYHdJfhLA&?ed=2560&D1BQWp1J&&fOy3003Le"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.26.3.162-443
+  type: vless
+  server: 104.26.3.162
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/F40b7zauRKd5yCvGLBr2kvDZ&?ed=2560&qOgGLl2iSTC4w&&dCX1kFvlPsYGwDNuyo"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.26.4.90-443
+  type: vless
+  server: 104.26.4.90
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/GFceafHhjtnnH&?ed=2560&KY8KeokjJZMV8ix&&aiXkA1Z6GpPTuU"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.26.5.134-443
+  type: vless
+  server: 104.26.5.134
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/Cej7QsSGsNEOJhyyyCaVm&?ed=2560&UcMxZ6WbAUIjqxRMlYlGzk0R&&41WSJe3L0huNNgxPIy8"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.26.8.117-443
+  type: vless
+  server: 104.26.8.117
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/PlqOde56fONv1OI&?ed=2560&FYZmQnnOd78hvQorXEQwTB&&FYPOfgBhP"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-104.31.16.158-443
+  type: vless
+  server: 104.31.16.158
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/nB1IIXAJFKpcwKdJt2NF&?ed=2560&6Dihq8vCItdg6&&JBhAQPFBBarJCuqm"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: ZhiXuanWang-20260112_1008-108.162.198.37-443
+  type: vless
+  server: 108.162.198.37
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/64e97j0uGv2MGy&?ed=2560&0v90ygDOTncn3&&FJbCrLBx"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-162.159.128.253-443
+  type: vless
+  server: 162.159.128.253
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/cHQCPTQdORNd52a1rCrQG6Cb&?ed=2560&taFs0oRZdNrOk5Ru&&XZkLebCpRSqmf4l4kXoEg"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-162.159.136.89-443
+  type: vless
+  server: 162.159.136.89
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/oL2UFbsM5eY&?ed=2560&xTfb6QVNtDmKz&&8YLCGC40gt9JlqrIUQf87"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-162.159.137.204-443
+  type: vless
+  server: 162.159.137.204
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/0p5zz7wzv&?ed=2560&MMp1Dr7Y&&U10ZY6y5GiRTU8"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-162.159.140.116-443
+  type: vless
+  server: 162.159.140.116
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/CdPUdMP1VG&?ed=2560&E7hTvgEJF5iNY5hPZ&&eCM9RRF7x4GLYWDMsAB1x0dW"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-162.159.140.85-443
+  type: vless
+  server: 162.159.140.85
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/xZgpkbTQpK4&?ed=2560&FRC1RzGHAhgN&&8Fn1L9r5zE30P8nhnEj6iE"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-162.159.24.131-443
+  type: vless
+  server: 162.159.24.131
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/aRVJv3v2Gy1V7ddWdD&?ed=2560&MsDXMNusKq8wfO7ZQhx&&fqr4Xv45Eo"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: ZhiXuanWang-20260112_1008-162.159.38.143-443
+  type: vless
+  server: 162.159.38.143
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/lmvaEK9eTCgXhU4ZsV&?ed=2560&m5JlG3YqQByFXKB&&LiJl4whrCs"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: ZhiXuanWang-20260112_1008-162.159.39.196-443
+  type: vless
+  server: 162.159.39.196
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/jeOEeC8JsBaRxu52iB&?ed=2560&EiFdcbZQzdGD4yusDci&&MttsjYqVhHtNgJVN3P"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: ZhiXuanWang-20260112_1008-162.159.44.177-443
+  type: vless
+  server: 162.159.44.177
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/8S5xYmph&?ed=2560&aT5ahTAUGUGZngRHC&&DL84x1m7R2qZ"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: ZhiXuanWang-20260112_1008-162.159.45.77-443
+  type: vless
+  server: 162.159.45.77
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/TUFwd7WEhXbE2SqDk&?ed=2560&7AUOTF7QhuGogh4hZgh2pY6M&&4m6Q3hAg2F"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: ZhiXuanWang-20260112_1008-162.159.46.164-443
+  type: vless
+  server: 162.159.46.164
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/mquWaZ7LF66RlXIGxY0feqnA&?ed=2560&OzVJ9XoqvMm40BsHQAuvc&&JMJd0OEVwkqObADKWr7"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-162.159.58.65-443
+  type: vless
+  server: 162.159.58.65
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/DB8ziZ7997nbpxn&?ed=2560&ZTPfxmHId4slGnOz6&&m7MKmlZoC"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-162.159.61.183-443
+  type: vless
+  server: 162.159.61.183
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/y6BpMSHvFBg3pb&?ed=2560&FwyppY4PkME&&xa5srZwWsPQmLTky"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: ZhiXuanWang-20260112_1008-172.64.229.130-443
+  type: vless
+  server: 172.64.229.130
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/CehuxHWLXS&?ed=2560&skzpnJpE&&MJy1lcMuq0neQfzd19ZM4lt"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-172.64.229.7-443
+  type: vless
+  server: 172.64.229.7
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/dOJVIcbBRVqzE5QBTmbEk&?ed=2560&gBEMDiqogKGcaitEL&&29vKYkzlrDy882"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-172.64.48.226-443
+  type: vless
+  server: 172.64.48.226
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/4vjCnX0bGbBFy&?ed=2560&3fUYzSflc2Uq&&XA9BAiFSHyrfonpnUI8ECZ8K"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-172.64.52.127-443
+  type: vless
+  server: 172.64.52.127
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/TbkfQ316y5M4La7WzyynTTk&?ed=2560&WdC9wVFBVtrsn&&hwizrGCg7L6DDhZCc0SQx"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: ZhiXuanWang-20260112_1008-172.64.52.20-443
+  type: vless
+  server: 172.64.52.20
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/LEFH9S3BA&?ed=2560&NaCUF72DN0cB8TB7kuAG&&dVDbE4wP"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: ZhiXuanWang-20260112_1008-172.64.53.42-443
+  type: vless
+  server: 172.64.53.42
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/wIaDMMGhz0SoSxNXWI&?ed=2560&aWwCg4w3vNen&&nn0Jdb0t0"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-172.64.82.114-443
+  type: vless
+  server: 172.64.82.114
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/fUmIdwDSw0hkrkunCP&?ed=2560&NFzRySSzVsL3L4K25YAYACXN&&6VAmhlhSGrmu7zHm6yRb"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-172.64.91.69-443
+  type: vless
+  server: 172.64.91.69
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/avOfkDFM&?ed=2560&Nr2iGQ9jW&&uXGpYOXiYqJzhH"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-173.245.49.194-443
+  type: vless
+  server: 173.245.49.194
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/k9ttzaGovHOtmIoe&?ed=2560&EcBPim1YxBd&&BUNqwQZHVBHD6wy9iR"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-198.41.194.162-443
+  type: vless
+  server: 198.41.194.162
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/63G1KqJBzBOg&?ed=2560&7AnYHNGTujtTmImoJ1sRjpzd&&UXQyIHTBQSwhiyr"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-198.41.208.15-443
+  type: vless
+  server: 198.41.208.15
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/FBfiC14A1zrLp3b&?ed=2560&akNyWSNzDIaG9kG&&CRKd40talTXxFPv"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: Uouin-20260112_1008-198.41.208.224-443
+  type: vless
+  server: 198.41.208.224
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/RCBnoGeLARqhB&?ed=2560&rzcxqtJKjg&&5HzDUkbptvrfcCm7"
+    headers:
+      Host: 9090.qibin.dpdns.org
+- name: 备用节点-9090.qibin.dpdns.org-443
+  type: vless
+  server: 9090.qibin.dpdns.org
+  port: 443
+  uuid: 8cbf169d-b7cc-4870-bed1-c72776c3f6f8
+  udp: false
+  tls: true
+  sni: 9090.qibin.dpdns.org
+  network: ws
+  ws-opts:
+    path: "/h1WEcQBMvyLbD&?ed=2560&7ogOpiZslRPu8Uuaurq8HsHZ&&4wfR97i6oySZ"
+    headers:
+      Host: 9090.qibin.dpdns.org
+proxy-groups:
+- name: 🚀 域名手动选择.sjq
+  type: select
+  proxies:
+    - 自动选择
+
+    - 采集时间2026-01-12-10-08-1.1.1.1-443
+    - Uouin-20260112_1008-104.16.105.166-443
+    - IPDB-20260112_1008-104.16.145.157-443
+    - IPDB-20260112_1008-104.16.147.102-443
+    - IPDB-20260112_1008-104.16.150.48-443
+    - IPDB-20260112_1008-104.16.154.251-443
+    - Uouin-20260112_1008-104.16.65.1-443
+    - IPDB-20260112_1008-104.17.100.245-443
+    - Uouin-20260112_1008-104.17.139.37-443
+    - Uouin-20260112_1008-104.17.142.212-443
+    - Uouin-20260112_1008-104.17.162.3-443
+    - Uouin-20260112_1008-104.17.167.134-443
+    - IPDB-20260112_1008-104.17.57.77-443
+    - Uouin-20260112_1008-104.17.69.244-443
+    - Uouin-20260112_1008-104.18.151.172-443
+    - Uouin-20260112_1008-104.18.166.129-443
+    - Uouin-20260112_1008-104.18.189.153-443
+    - Uouin-20260112_1008-104.18.223.253-443
+    - Uouin-20260112_1008-104.18.255.167-443
+    - IPDB-20260112_1008-104.18.47.4-443
+    - Uouin-20260112_1008-104.18.81.19-443
+    - Uouin-20260112_1008-104.18.89.52-443
+    - Uouin-20260112_1008-104.19.148.121-443
+    - Uouin-20260112_1008-104.19.154.200-443
+    - IPDB-20260112_1008-104.19.154.238-443
+    - Uouin-20260112_1008-104.19.212.207-443
+    - Uouin-20260112_1008-104.19.220.22-443
+    - IPDB-20260112_1008-104.19.32.87-443
+    - IPDB-20260112_1008-104.19.35.193-443
+    - Uouin-20260112_1008-104.26.3.162-443
+    - Uouin-20260112_1008-104.26.4.90-443
+    - Uouin-20260112_1008-104.26.5.134-443
+    - Uouin-20260112_1008-104.26.8.117-443
+    - Uouin-20260112_1008-104.31.16.158-443
+    - ZhiXuanWang-20260112_1008-108.162.198.37-443
+    - Uouin-20260112_1008-162.159.128.253-443
+    - Uouin-20260112_1008-162.159.136.89-443
+    - Uouin-20260112_1008-162.159.137.204-443
+    - Uouin-20260112_1008-162.159.140.116-443
+    - Uouin-20260112_1008-162.159.140.85-443
+    - Uouin-20260112_1008-162.159.24.131-443
+    - ZhiXuanWang-20260112_1008-162.159.38.143-443
+    - ZhiXuanWang-20260112_1008-162.159.39.196-443
+    - ZhiXuanWang-20260112_1008-162.159.44.177-443
+    - ZhiXuanWang-20260112_1008-162.159.45.77-443
+    - ZhiXuanWang-20260112_1008-162.159.46.164-443
+    - Uouin-20260112_1008-162.159.58.65-443
+    - Uouin-20260112_1008-162.159.61.183-443
+    - ZhiXuanWang-20260112_1008-172.64.229.130-443
+    - Uouin-20260112_1008-172.64.229.7-443
+    - Uouin-20260112_1008-172.64.48.226-443
+    - Uouin-20260112_1008-172.64.52.127-443
+    - ZhiXuanWang-20260112_1008-172.64.52.20-443
+    - ZhiXuanWang-20260112_1008-172.64.53.42-443
+    - Uouin-20260112_1008-172.64.82.114-443
+    - Uouin-20260112_1008-172.64.91.69-443
+    - Uouin-20260112_1008-173.245.49.194-443
+    - Uouin-20260112_1008-198.41.194.162-443
+    - Uouin-20260112_1008-198.41.208.15-443
+    - Uouin-20260112_1008-198.41.208.224-443
+    - 备用节点-9090.qibin.dpdns.org-443
+- name: 🚀 国外自动选择.sjq
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 600 #自动测试间隔
+  tolerance: 30
+  proxies:
+
+    - 采集时间2026-01-12-10-08-1.1.1.1-443
+    - Uouin-20260112_1008-104.16.105.166-443
+    - IPDB-20260112_1008-104.16.145.157-443
+    - IPDB-20260112_1008-104.16.147.102-443
+    - IPDB-20260112_1008-104.16.150.48-443
+    - IPDB-20260112_1008-104.16.154.251-443
+    - Uouin-20260112_1008-104.16.65.1-443
+    - IPDB-20260112_1008-104.17.100.245-443
+    - Uouin-20260112_1008-104.17.139.37-443
+    - Uouin-20260112_1008-104.17.142.212-443
+    - Uouin-20260112_1008-104.17.162.3-443
+    - Uouin-20260112_1008-104.17.167.134-443
+    - IPDB-20260112_1008-104.17.57.77-443
+    - Uouin-20260112_1008-104.17.69.244-443
+    - Uouin-20260112_1008-104.18.151.172-443
+    - Uouin-20260112_1008-104.18.166.129-443
+    - Uouin-20260112_1008-104.18.189.153-443
+    - Uouin-20260112_1008-104.18.223.253-443
+    - Uouin-20260112_1008-104.18.255.167-443
+    - IPDB-20260112_1008-104.18.47.4-443
+    - Uouin-20260112_1008-104.18.81.19-443
+    - Uouin-20260112_1008-104.18.89.52-443
+    - Uouin-20260112_1008-104.19.148.121-443
+    - Uouin-20260112_1008-104.19.154.200-443
+    - IPDB-20260112_1008-104.19.154.238-443
+    - Uouin-20260112_1008-104.19.212.207-443
+    - Uouin-20260112_1008-104.19.220.22-443
+    - IPDB-20260112_1008-104.19.32.87-443
+    - IPDB-20260112_1008-104.19.35.193-443
+    - Uouin-20260112_1008-104.26.3.162-443
+    - Uouin-20260112_1008-104.26.4.90-443
+    - Uouin-20260112_1008-104.26.5.134-443
+    - Uouin-20260112_1008-104.26.8.117-443
+    - Uouin-20260112_1008-104.31.16.158-443
+    - ZhiXuanWang-20260112_1008-108.162.198.37-443
+    - Uouin-20260112_1008-162.159.128.253-443
+    - Uouin-20260112_1008-162.159.136.89-443
+    - Uouin-20260112_1008-162.159.137.204-443
+    - Uouin-20260112_1008-162.159.140.116-443
+    - Uouin-20260112_1008-162.159.140.85-443
+    - Uouin-20260112_1008-162.159.24.131-443
+    - ZhiXuanWang-20260112_1008-162.159.38.143-443
+    - ZhiXuanWang-20260112_1008-162.159.39.196-443
+    - ZhiXuanWang-20260112_1008-162.159.44.177-443
+    - ZhiXuanWang-20260112_1008-162.159.45.77-443
+    - ZhiXuanWang-20260112_1008-162.159.46.164-443
+    - Uouin-20260112_1008-162.159.58.65-443
+    - Uouin-20260112_1008-162.159.61.183-443
+    - ZhiXuanWang-20260112_1008-172.64.229.130-443
+    - Uouin-20260112_1008-172.64.229.7-443
+    - Uouin-20260112_1008-172.64.48.226-443
+    - Uouin-20260112_1008-172.64.52.127-443
+    - ZhiXuanWang-20260112_1008-172.64.52.20-443
+    - ZhiXuanWang-20260112_1008-172.64.53.42-443
+    - Uouin-20260112_1008-172.64.82.114-443
+    - Uouin-20260112_1008-172.64.91.69-443
+    - Uouin-20260112_1008-173.245.49.194-443
+    - Uouin-20260112_1008-198.41.194.162-443
+    - Uouin-20260112_1008-198.41.208.15-443
+    - Uouin-20260112_1008-198.41.208.224-443
+    - 备用节点-9090.qibin.dpdns.org-443
+
+- name: sjq.国内域名直连
+  type: select
+  proxies:
+    - DIRECT
+    - 🚀 域名手动选择.sjq
+rules:
+# 本人自用规则，不一定适合所有人所有客户端，如客户端因规则问题无法订阅就删除对应规则吧，每个人都有自己习惯的规则，自行研究哦
+# 策略规则，建议使用meta内核，部分规则需打开clash mate的使用geoip dat版数据库，比如TG规则就需要，或者自定义geoip的规则订阅
+# 这是geoip的规则订阅链接，https://cdn.jsdelivr.net/gh/Loyalsoldier/geoip@release/Country.mmdb
+# - GEOSITE,category-ads-all,REJECT #简单广告过滤规则，要增加规则数可使用category-ads-all
+- GEOSITE,cn,DIRECT #国内域名直连规则
+- GEOIP,CN,DIRECT,no-resolve #国内IP直连规则
+- GEOSITE,cloudflare,🚀 域名手动选择.sjq #CF域名规则
+- GEOIP,CLOUDFLARE,🚀 域名手动选择.sjq,no-resolve #CFIP规则
+- GEOSITE,gfw,🚀 域名手动选择.sjq #GFW域名规则
+- GEOSITE,google,🚀 域名手动选择.sjq #GOOGLE域名规则
+- GEOIP,GOOGLE,🚀 域名手动选择.sjq,no-resolve #GOOGLE IP规则
+- GEOSITE,netflix,🚀 域名手动选择.sjq #奈飞域名规则
+- GEOIP,NETFLIX,🚀 域名手动选择.sjq,no-resolve #奈飞IP规则
+- GEOSITE,telegram,🚀 域名手动选择.sjq #TG域名规则
+- GEOIP,TELEGRAM,🚀 域名手动选择.sjq,no-resolve #TG IP规则
+- GEOSITE,openai,🚀 域名手动选择.sjq #GPT规则
+- DOMAIN-SUFFIX,ping0.io,🚀 域名手动选择.sjq
+- DOMAIN-SUFFIX,ping0.org,🚀 域名手动选择.sjq
+- MATCH,sjq.国内域名直连
